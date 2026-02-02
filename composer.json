@@ -1,0 +1,13 @@
+{
+    "name": "logos/mgfx",
+        
+ "autoload": {
+        "classmap": [
+            "app/"
+        ]
+    },
+    "require": {
+        "josantonius/session": "2.0",
+        "brenno-duarte/modern-php-exception": "2.2"
+    }
+}

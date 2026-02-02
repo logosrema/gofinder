@@ -1,0 +1,5 @@
+<?php
+(extract($_POST));
+ $res =  AdminModel::authenticate($email, $password) ?? [];
+echo json_encode($res);
+// echo "hello";
